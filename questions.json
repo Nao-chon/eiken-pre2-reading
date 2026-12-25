@@ -1,0 +1,56 @@
+[
+  {
+    "id": "q001",
+    "question": "Why do some supermarkets in big cities grow vegetables on their roofs?",
+    "question_ja": "大都市の一部のスーパーマーケットが屋上で野菜を育てているのはなぜですか？",
+    "passage": "In many large cities, finding enough space for traditional farms is difficult. As a result, some supermarkets have started using their flat roofs to grow tomatoes, lettuce, and herbs. Although setting up a rooftop garden takes time and effort, store owners say it is worth it.\n\nOne major reason is that <mark>growing food right above the store cuts down on the distance trucks have to travel, which helps keep produce fresh and lowers delivery expenses</mark>. Customers also enjoy knowing that the vegetables they buy were harvested just a few hours earlier.",
+    "passage_ja": "多くの大都市では、従来の農場のための十分なスペースを見つけることが困難です。その結果、一部のスーパーマーケットは平らな屋上を利用して、トマトやレタス、ハーブを育て始めています。屋上菜園の設置には時間と労力がかかりますが、店のオーナーたちはそれだけの価値があると言います。\n\n大きな理由の一つは、店のすぐ上で食材を育てることでトラックの移動距離が短くなり、農産物を新鮮に保ちつつ配送費を抑えられることです。また、客も自分が買う野菜がほんの数時間前に収穫されたものだと知って喜んでいます。",
+    "choices": [
+      {
+        "en": "To attract more tourists to visit the city center.",
+        "ja": "市の中心部にもっと多くの観光客を呼び込むため。"
+      },
+      {
+        "en": "To reduce transportation costs and keep the vegetables fresh.",
+        "ja": "輸送コストを削減し、野菜を新鮮に保つため。"
+      },
+      {
+        "en": "To give local farmers a free place to sell their crops.",
+        "ja": "地元の農家に作物を無料で売る場所を提供するため。"
+      },
+      {
+        "en": "To make the supermarket buildings cooler during the winter.",
+        "ja": "冬の間、スーパーマーケットの建物を涼しく保つため。"
+      }
+    ],
+    "answer_index": 1,
+    "paraphrase": "lowers delivery expenses ⇔ reduce transportation costs / keep produce fresh ⇔ keep the vegetables fresh"
+  },
+  {
+    "id": "q002",
+    "question": "What is one benefit of borrowing tools from the \"Library of Things\"?",
+    "question_ja": "「モノの図書館（Library of Things）」から道具を借りる利点の一つは何ですか？",
+    "passage": "Most people think of libraries as quiet places to borrow books or magazines. However, a growing number of community libraries now offer a \"Library of Things.\" In addition to books, members can borrow useful objects such as camping tents, sewing machines, and electric drills for a week or two.\n\nThis service has become popular for several reasons. <mark>People do not have to buy expensive items that they might only use once or twice a year, and they also save space at home.</mark> In addition, sharing tools within a neighborhood reduces waste and helps protect the environment.",
+    "passage_ja": "ほとんどの人は、図書館を本や雑誌を借りる静かな場所だと考えています。しかし、現在では「モノの図書館」を提供する地域の図書館が増えています。本に加えて、利用者はキャンプ用テントやミシン、電動ドリルといった便利な道具を1〜2週間借りることができます。\n\nこのサービスはいくつかの理由で人気を集めています。人々は年に1、2回しか使わないかもしれない高価な品物を買わなくて済み、自宅のスペースも節約できます。さらに、地域内で道具を共有することはゴミを減らし、環境保護にも役立ちます。",
+    "choices": [
+      {
+        "en": "Members are allowed to keep the borrowed tools forever.",
+        "ja": "利用者は借りた道具を永久に手元に置いておくことができる。"
+      },
+      {
+        "en": "Libraries can replace all of their old books with new tools.",
+        "ja": "図書館は古い本をすべて新しい道具に置き換えることができる。"
+      },
+      {
+        "en": "Users can avoid spending money on items they rarely need.",
+        "ja": "利用者はめったに必要としない品物にお金を使うのを避けられる。"
+      },
+      {
+        "en": "People can learn how to repair broken camping tents for free.",
+        "ja": "人々は壊れたキャンプ用テントの修理方法を無料で学べる。"
+      }
+    ],
+    "answer_index": 2,
+    "paraphrase": "do not have to buy expensive items ⇔ avoid spending money on items / only use once or twice a year ⇔ rarely need"
+  }
+]

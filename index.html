@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>英検準2級 リーディング速習</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- 上部ヘッダー・モード切替 -->
+    <header class="top-bar">
+      <div class="top-bar-row">
+        <h1 class="app-title">英検準2級 読解練習</h1>
+        <span id="progress-badge" class="progress-badge" aria-live="polite">- / -</span>
+      </div>
+      <nav class="mode-tabs" aria-label="出題モード">
+        <button id="btn-mode-all" class="mode-tab active" type="button">
+          通常モード <span id="all-count" class="count-pill">0</span>
+        </button>
+        <button id="btn-mode-review" class="mode-tab" type="button">
+          復習モード <span id="wrong-count" class="count-pill count-pill-warn">0</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main id="main-content" class="main-content">
+      <!-- 読み込み・エラー・空状態メッセージ -->
+      <section id="status-view" class="status-card hidden">
+        <p id="status-title" class="status-title"></p>
+        <p id="status-message" class="status-message"></p>
+        <button id="btn-status-action" class="primary-btn hidden" type="button"></button>
+      </section>
+
+      <!-- 問題画面 -->
+      <article id="quiz-view" class="quiz-view hidden">
+        <!-- 設問（スクロールしても上部に見やすく固定） -->
+        <section class="question-sticky" aria-label="設問">
+          <div class="question-label">Q. 設問</div>
+          <p id="question-en" class="question-en"></p>
+        </section>
+
+        <!-- 抜粋英文 -->
+        <section class="passage-card" aria-label="抜粋英文">
+          <div id="passage-en" class="passage-en"></div>
+        </section>
+
+        <!-- 4択選択肢 -->
+        <section class="choices-section" aria-label="選択肢">
+          <div id="choices-list" class="choices-list"></div>
+        </section>
+
+        <!-- 解答後の結果・解説エリア -->
+        <section id="feedback-section" class="feedback-section hidden" aria-live="polite">
+          <div id="result-banner" class="result-banner">
+            <div class="result-banner-main">
+              <span id="result-icon" class="result-icon"></span>
+              <span id="result-text" class="result-text"></span>
+            </div>
+            <p id="review-notice" class="review-notice"></p>
+          </div>
+
+          <!-- 言い換えポイント -->
+          <div class="explanation-card paraphrase-card">
+            <h2 class="explanation-heading">言い換えのポイント</h2>
+            <p id="paraphrase-text" class="paraphrase-text"></p>
+          </div>
+
+          <!-- 日本語訳（設問・本文） -->
+          <div class="explanation-card">
+            <h2 class="explanation-heading">設問の日本語訳</h2>
+            <p id="question-ja" class="ja-text"></p>
+
+            <h2 class="explanation-heading sub-heading">抜粋英文の日本語訳</h2>
+            <div id="passage-ja" class="ja-text passage-ja"></div>
+          </div>
+
+          <!-- 手動での復習リスト操作ボタン -->
+          <div class="review-action-row">
+            <button id="btn-toggle-review" class="secondary-btn" type="button"></button>
+          </div>
+
+          <!-- 次の問題へボタン -->
+          <div class="next-action-bar">
+            <button id="btn-next" class="primary-btn" type="button">次の問題へ</button>
+          </div>
+        </section>
+      </article>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
