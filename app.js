@@ -181,7 +181,9 @@
     el.feedbackSection.classList.add("hidden");
 
     el.questionEn.textContent = q.question;
+    el.questionJa.textContent = "";
     el.passageEn.innerHTML = renderPassageHtml(q.passage, true);
+    el.passageJa.innerHTML = "";
 
     el.choicesList.innerHTML = "";
     q.choices.forEach((choice, idx) => {

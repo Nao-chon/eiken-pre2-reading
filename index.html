@@ -38,12 +38,16 @@
         <!-- 設問（スクロールしても上部に見やすく固定） -->
         <section class="question-sticky" aria-label="設問">
           <span class="question-label">Q.</span>
-          <p id="question-en" class="question-en"></p>
+          <div class="question-body">
+            <p id="question-en" class="question-en"></p>
+            <p id="question-ja" class="question-ja"></p>
+          </div>
         </section>
 
         <!-- 抜粋英文 -->
         <section class="passage-card" aria-label="抜粋英文">
           <div id="passage-en" class="passage-en"></div>
+          <div id="passage-ja" class="passage-ja"></div>
         </section>
 
         <!-- 4択選択肢 -->
@@ -65,15 +69,6 @@
           <div class="explanation-card paraphrase-card">
             <h2 class="explanation-heading">言い換えのポイント</h2>
             <p id="paraphrase-text" class="paraphrase-text"></p>
-          </div>
-
-          <!-- 日本語訳（設問・本文） -->
-          <div class="explanation-card">
-            <h2 class="explanation-heading">設問の日本語訳</h2>
-            <p id="question-ja" class="ja-text"></p>
-
-            <h2 class="explanation-heading sub-heading">抜粋英文の日本語訳</h2>
-            <div id="passage-ja" class="ja-text passage-ja"></div>
           </div>
 
           <!-- 手動での復習リスト操作ボタン -->
