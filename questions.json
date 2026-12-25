@@ -1,56 +1,569 @@
 [
   {
-    "id": "q001",
-    "question": "Why do some supermarkets in big cities grow vegetables on their roofs?",
-    "question_ja": "大都市の一部のスーパーマーケットが屋上で野菜を育てているのはなぜですか？",
-    "passage": "In many large cities, finding enough space for traditional farms is difficult. As a result, some supermarkets have started using their flat roofs to grow tomatoes, lettuce, and herbs. Although setting up a rooftop garden takes time and effort, store owners say it is worth it.\n\nOne major reason is that <mark>growing food right above the store cuts down on the distance trucks have to travel, which helps keep produce fresh and lowers delivery expenses</mark>. Customers also enjoy knowing that the vegetables they buy were harvested just a few hours earlier.",
-    "passage_ja": "多くの大都市では、従来の農場のための十分なスペースを見つけることが困難です。その結果、一部のスーパーマーケットは平らな屋上を利用して、トマトやレタス、ハーブを育て始めています。屋上菜園の設置には時間と労力がかかりますが、店のオーナーたちはそれだけの価値があると言います。\n\n大きな理由の一つは、店のすぐ上で食材を育てることでトラックの移動距離が短くなり、農産物を新鮮に保ちつつ配送費を抑えられることです。また、客も自分が買う野菜がほんの数時間前に収穫されたものだと知って喜んでいます。",
+    "id": "set1-01",
+    "question": "What is true about the park cleanup event?",
+    "question_ja": "公園の清掃イベントについて正しいことはどれですか？",
+    "passage": "From: Maya Lin / To: Kenji Sato / Subject: Saturday park cleanup\n\nHi Kenji,\nI hope your week is going well. I am writing to share the details of the community park cleanup this Saturday. Our volunteer group will gather at the main gate of Riverside Park at 9:00 a.m. <mark>The event will last for about two hours, and anyone from the neighborhood is welcome to join.</mark> Gloves and trash bags will be provided by the city office, so you do not need to bring any cleaning tools.",
+    "passage_ja": "差出人：マヤ・リン ／ 宛先：ケンジ・サトウ ／ 件名：土曜日の公園清掃について\n\nケンジへ\n良い一週間を過ごしているといいのですが。今週土曜日の地域公園清掃の詳細を共有するためにメールしています。私たちのボランティアグループは午前9時にリバーサイド公園の正門に集合します。イベントは約2時間続く予定で、地域の誰でも気軽に参加できます。手袋とゴミ袋は市役所が用意してくれるので、掃除道具を持ってくる必要はありません。",
     "choices": [
       {
-        "en": "To attract more tourists to visit the city center.",
-        "ja": "市の中心部にもっと多くの観光客を呼び込むため。"
+        "en": "It will take around two hours and is open to local residents.",
+        "ja": "約2時間かかり、地域住民なら誰でも参加できる。"
       },
+      {
+        "en": "Participants must buy their own gloves and trash bags.",
+        "ja": "参加者は自分で手袋とゴミ袋を購入しなければならない。"
+      },
+      {
+        "en": "It is only open to high school students who belong to the club.",
+        "ja": "そのクラブに所属する高校生だけが参加できる。"
+      },
+      {
+        "en": "It will start at 9:00 a.m. next Sunday at the city office.",
+        "ja": "来週の日曜日の午前9時に市役所で始まる。"
+      }
+    ],
+    "answer_index": 0,
+    "paraphrase": "last for about two hours ⇔ take around two hours / anyone from the neighborhood is welcome ⇔ open to local residents"
+  },
+  {
+    "id": "set1-02",
+    "question": "Maya thinks that",
+    "question_ja": "マヤは次のように考えています。",
+    "passage": "So far, more than twenty people have signed up, including several teachers and families with young children. Yesterday, I walked around the park to check which areas need the most attention. The walking paths were fairly clean, but there were many plastic bottles near the picnic benches. <mark>With so many volunteers joining us, I am sure we can finish cleaning the whole park easily.</mark>",
+    "passage_ja": "これまでに、数人の先生や小さな子ども連れの家族を含め、20人以上が申し込んでいます。昨日、どの場所が一番手を入れる必要があるか確認するために公園を歩いて回りました。遊歩道はかなりきれいでしたが、ピクニックベンチの近くにペットボトルがたくさん落ちていました。これだけ多くのボランティアが参加してくれるので、公園全体を簡単に掃除し終えられると思います。",
+    "choices": [
+      {
+        "en": "the walking paths are the dirtiest part of the park.",
+        "ja": "遊歩道が公園の中で最も汚れている場所だ。"
+      },
+      {
+        "en": "not enough people have signed up for the event yet.",
+        "ja": "まだイベントに十分な人数が申し込んでいない。"
+      },
+      {
+        "en": "the group will have no trouble cleaning the entire park.",
+        "ja": "グループは公園全体を問題なく掃除し終えられるだろう。"
+      },
+      {
+        "en": "young children should stay away from the picnic benches.",
+        "ja": "小さな子どもはピクニックベンチに近づかない方がよい。"
+      }
+    ],
+    "answer_index": 2,
+    "paraphrase": "finish cleaning the whole park easily ⇔ have no trouble cleaning the entire park"
+  },
+  {
+    "id": "set1-03",
+    "question": "What does Maya suggest to Kenji?",
+    "question_ja": "マヤはケンジに何を提案していますか？",
+    "passage": "After the cleanup, a local bakery is going to give free sandwiches and drinks to everyone who helps. <mark>If you want to come, please reply to this email by Thursday evening so I can add your name to the list.</mark> Also, the weather forecast says it might be sunny and warm, so wearing a hat would be a good idea. Let me know if you have any questions.",
+    "passage_ja": "清掃の後、地元のパン屋さんが手伝ってくれた全員に無料のサンドイッチと飲み物を配ってくれる予定です。もし参加したい場合は、リストにあなたの名前を追加できるよう、木曜日の夕方までにこのメールに返信してください。また、天気予報では晴れて暖かくなりそうなので、帽子をかぶってくると良いと思います。質問があれば知らせてください。",
+    "choices": [
+      {
+        "en": "Bringing sandwiches from a local bakery on Saturday.",
+        "ja": "土曜日に地元のパン屋からサンドイッチを持ってくること。"
+      },
+      {
+        "en": "Sending her a reply by Thursday evening to join.",
+        "ja": "参加するために木曜日の夕方までに彼女へ返信すること。"
+      },
+      {
+        "en": "Checking the weather forecast before leaving home on Sunday.",
+        "ja": "日曜日に家を出る前に天気予報を確認すること。"
+      },
+      {
+        "en": "Calling the city office to reserve a free hat.",
+        "ja": "無料の帽子を予約するために市役所へ電話すること。"
+      }
+    ],
+    "answer_index": 1,
+    "paraphrase": "reply to this email by Thursday evening ⇔ Sending her a reply by Thursday evening"
+  },
+  {
+    "id": "set1-04",
+    "question": "Why have some supermarkets in big cities started growing vegetables on their roofs?",
+    "question_ja": "大都市の一部のスーパーマーケットが屋上で野菜を育て始めたのはなぜですか？",
+    "passage": "In many large cities, finding open land for traditional farms is difficult. As a result, some supermarkets have started using their flat roofs to grow tomatoes, lettuce, and herbs. <mark>Growing food right above the store cuts down on the distance trucks have to travel, which helps keep produce fresh and lowers delivery expenses.</mark> Customers also enjoy knowing that the vegetables they buy were harvested just a few hours earlier.",
+    "passage_ja": "多くの大都市では、従来の農場のための開けた土地を見つけることが困難です。その結果、一部のスーパーマーケットは平らな屋上を利用して、トマトやレタス、ハーブを育て始めています。店のすぐ上で食材を育てることでトラックの移動距離が短くなり、農産物を新鮮に保ちつつ配送費を抑えられるのです。また、客も自分が買う野菜がほんの数時間前に収穫されたものだと知って喜んでいます。",
+    "choices": [
       {
         "en": "To reduce transportation costs and keep the vegetables fresh.",
         "ja": "輸送コストを削減し、野菜を新鮮に保つため。"
+      },
+      {
+        "en": "To attract more tourists to visit the city center.",
+        "ja": "市の中心部にもっと多くの観光客を呼び込むため。"
       },
       {
         "en": "To give local farmers a free place to sell their crops.",
         "ja": "地元の農家に作物を無料で売る場所を提供するため。"
       },
       {
-        "en": "To make the supermarket buildings cooler during the winter.",
-        "ja": "冬の間、スーパーマーケットの建物を涼しく保つため。"
+        "en": "To replace all traditional farms outside the city.",
+        "ja": "郊外の従来の農場をすべて置き換えるため。"
       }
     ],
-    "answer_index": 1,
+    "answer_index": 0,
     "paraphrase": "lowers delivery expenses ⇔ reduce transportation costs / keep produce fresh ⇔ keep the vegetables fresh"
   },
   {
-    "id": "q002",
-    "question": "What is one benefit of borrowing tools from the \"Library of Things\"?",
-    "question_ja": "「モノの図書館（Library of Things）」から道具を借りる利点の一つは何ですか？",
-    "passage": "Most people think of libraries as quiet places to borrow books or magazines. However, a growing number of community libraries now offer a \"Library of Things.\" In addition to books, members can borrow useful objects such as camping tents, sewing machines, and electric drills for a week or two.\n\nThis service has become popular for several reasons. <mark>People do not have to buy expensive items that they might only use once or twice a year, and they also save space at home.</mark> In addition, sharing tools within a neighborhood reduces waste and helps protect the environment.",
-    "passage_ja": "ほとんどの人は、図書館を本や雑誌を借りる静かな場所だと考えています。しかし、現在では「モノの図書館」を提供する地域の図書館が増えています。本に加えて、利用者はキャンプ用テントやミシン、電動ドリルといった便利な道具を1〜2週間借りることができます。\n\nこのサービスはいくつかの理由で人気を集めています。人々は年に1、2回しか使わないかもしれない高価な品物を買わなくて済み、自宅のスペースも節約できます。さらに、地域内で道具を共有することはゴミを減らし、環境保護にも役立ちます。",
+    "id": "set1-05",
+    "question": "How do rooftop gardens help buildings during hot weather?",
+    "question_ja": "屋上菜園は暑い時期に建物にどのように役立ちますか？",
+    "passage": "Rooftop gardens do more than just produce food. They also bring environmental benefits to crowded urban areas. <mark>During the summer, soil and plants absorb sunlight that would normally heat up the roof, keeping the inside of the building cooler.</mark> Because of this, store owners and apartment managers can use less air conditioning, which saves electricity and reduces energy bills.",
+    "passage_ja": "屋上菜園は食料を生産するだけではありません。混雑した都市部に環境面の利点ももたらします。夏の間、土や植物は通常なら屋根を熱くしてしまう日光を吸収し、建物の内部をより涼しく保ちます。このため、店のオーナーやマンションの管理者は冷房の使用を減らすことができ、電力の節約や電気代の削減につながります。",
     "choices": [
       {
-        "en": "Members are allowed to keep the borrowed tools forever.",
-        "ja": "利用者は借りた道具を永久に手元に置いておくことができる。"
+        "en": "They reflect sunlight onto nearby streets to make them brighter.",
+        "ja": "近くの通りに日光を反射させて明るくする。"
       },
       {
-        "en": "Libraries can replace all of their old books with new tools.",
-        "ja": "図書館は古い本をすべて新しい道具に置き換えることができる。"
+        "en": "They help keep indoor temperatures lower and save electricity.",
+        "ja": "室内の温度を低く保ち、電力を節約するのに役立つ。"
+      },
+      {
+        "en": "They produce enough solar power to run the air conditioning.",
+        "ja": "冷房を動かすのに十分な太陽光発電を行う。"
+      },
+      {
+        "en": "They protect the roofs from strong winter snowstorms.",
+        "ja": "冬の激しい吹雪から屋根を守る。"
+      }
+    ],
+    "answer_index": 1,
+    "paraphrase": "keeping the inside of the building cooler ... saves electricity ⇔ keep indoor temperatures lower and save electricity"
+  },
+  {
+    "id": "set1-06",
+    "question": "What positive effect do community rooftop gardens have on local residents?",
+    "question_ja": "地域の屋上菜園は地元住民にどのような良い影響を与えていますか？",
+    "passage": "In addition to supermarkets, some apartment buildings and schools have created shared rooftop gardens. <mark>Neighbors who rarely spoke to one another before now meet regularly to water plants and share gardening tips.</mark> Teachers also use school rooftop gardens to show children how food grows. Many people say these green spaces make city life feel calmer and more connected.",
+    "passage_ja": "スーパーマーケットに加えて、一部のマンションや学校も共用の屋上菜園を作っています。以前はほとんど話すことがなかった近所の人々が、今では植物に水をやったり園芸のコツを共有したりするために定期的に顔を合わせています。先生たちも、食べ物がどのように育つかを子どもたちに教えるために学校の屋上菜園を利用しています。多くの人が、こうした緑の空間は都会の暮らしをより穏やかでつながりのあるものにしてくれると言います。",
+    "choices": [
+      {
+        "en": "Residents can sell their vegetables to local schools.",
+        "ja": "住民は地元の学校に自分の野菜を売ることができる。"
+      },
+      {
+        "en": "People move out of apartments to live in the countryside.",
+        "ja": "人々はマンションを出て田舎に住むようになる。"
+      },
+      {
+        "en": "Neighbors get more chances to talk and interact with each other.",
+        "ja": "近所の人々が互いに話したり交流したりする機会が増える。"
+      },
+      {
+        "en": "Children spend less time studying science at school.",
+        "ja": "子どもたちが学校で理科を勉強する時間が減る。"
+      }
+    ],
+    "answer_index": 2,
+    "paraphrase": "meet regularly to water plants and share gardening tips ⇔ get more chances to talk and interact with each other"
+  },
+  {
+    "id": "set1-07",
+    "question": "Why do some building owners hesitate to start a rooftop garden?",
+    "question_ja": "一部の建物の所有者が屋上菜園を始めるのをためらうのはなぜですか？",
+    "passage": "Despite these benefits, not every building is ready for a rooftop garden. <mark>Wet soil and heavy planters add a lot of weight, so older buildings often need costly repairs before a garden can be safely built.</mark> Taking care of plants also requires regular time and effort throughout the year. Still, city planners believe that better designs will allow more buildings to include green roofs in the future.",
+    "passage_ja": "こうした利点があるにもかかわらず、すべての建物が屋上菜園に対応できるわけではありません。湿った土や重いプランターは大きな重量を加えるため、古い建物では安全に菜園を作る前に高額な補強工事が必要になることが多いのです。また、植物の世話には年間を通して定期的な時間と労力が必要です。それでも都市計画の専門家たちは、より良い設計によって今後さらに多くの建物が屋上緑化を取り入れられるようになると考えています。",
+    "choices": [
+      {
+        "en": "City governments do not allow plants on apartment roofs.",
+        "ja": "市政府がマンションの屋上に植物を置くことを認めていないから。"
+      },
+      {
+        "en": "Vegetables grown on roofs do not taste as good as farm ones.",
+        "ja": "屋上で育てた野菜は農場のものほどおいしくないから。"
+      },
+      {
+        "en": "Most customers prefer buying vegetables shipped from far away.",
+        "ja": "ほとんどの客が遠くから運ばれた野菜を買うのを好むから。"
+      },
+      {
+        "en": "Preparing older buildings to hold the extra weight can be expensive.",
+        "ja": "古い建物を余分な重さに耐えられるように準備するには費用がかかるから。"
+      }
+    ],
+    "answer_index": 3,
+    "paraphrase": "add a lot of weight, so older buildings often need costly repairs ⇔ Preparing older buildings to hold the extra weight can be expensive"
+  },
+  {
+    "id": "set2-01",
+    "question": "Rachel cannot display her photos at the main hall because",
+    "question_ja": "レイチェルがメインホールに自分の写真を展示できない理由は、",
+    "passage": "From: Daniel Brooks / To: Rachel Kim / Subject: Spring photo exhibition\n\nDear Rachel,\nThank you for sending your application for the Spring Photo Exhibition. I really liked the mountain landscape photos you attached. Unfortunately, <mark>all the wall spaces in the main hall were already filled last week</mark>, so we cannot place your work there this time. I am sorry about this, especially since your photos are so impressive.",
+    "passage_ja": "差出人：ダニエル・ブルックス ／ 宛先：レイチェル・キム ／ 件名：春の写真展について\n\nレイチェルへ\n春の写真展への応募をありがとうございます。添付してくれた山の風景写真がとても気に入りました。残念ながら、メインホールの壁面スペースは先週すでにすべて埋まってしまったため、今回はあなたの作品をそこに展示することができません。あなたの写真が本当に素晴らしいだけに、申し訳なく思っています。",
+    "choices": [
+      {
+        "en": "her photos did not match the theme of the exhibition.",
+        "ja": "彼女の写真が展示会のテーマに合わなかったから。"
+      },
+      {
+        "en": "there is no space left in the main hall anymore.",
+        "ja": "メインホールにもう空きスペースが残っていないから。"
+      },
+      {
+        "en": "she forgot to attach her photos to the application email.",
+        "ja": "彼女が応募メールに写真を添付し忘れたから。"
+      },
+      {
+        "en": "the spring exhibition was canceled last week.",
+        "ja": "春の展示会が先週中止になったから。"
+      }
+    ],
+    "answer_index": 1,
+    "paraphrase": "all the wall spaces in the main hall were already filled ⇔ there is no space left in the main hall anymore"
+  },
+  {
+    "id": "set2-02",
+    "question": "What is true about the cafe gallery that Daniel mentions?",
+    "question_ja": "ダニエルが言及しているカフェギャラリーについて正しいことはどれですか？",
+    "passage": "However, I have another option for you. A cozy cafe right next to the art center has a small gallery corner, and <mark>the owner is looking for student photographers to show their nature photos next month.</mark> Unlike our main hall, the cafe stays open until 9:00 p.m., so many people who work during the day stop by in the evening. There is no fee to display your work there.",
+    "passage_ja": "ただ、別の選択肢があります。アートセンターのすぐ隣にある居心地の良いカフェに小さなギャラリーコーナーがあり、オーナーが来月、自然の写真を展示してくれる学生写真家を探しているのです。私たちのメインホールとは異なり、そのカフェは夜9時まで開いているので、日中に働く多くの人が夕方に立ち寄ります。そこに作品を展示するのに料金はかかりません。",
+    "choices": [
+      {
+        "en": "It charges students a small fee to hang their photos.",
+        "ja": "写真を飾るために学生から少額の料金を取っている。"
+      },
+      {
+        "en": "It closes earlier in the evening than the main hall.",
+        "ja": "メインホールよりも夕方早くに閉まる。"
+      },
+      {
+        "en": "Its owner wants students to exhibit nature pictures there.",
+        "ja": "オーナーは学生に自然の写真を展示してほしいと思っている。"
+      },
+      {
+        "en": "It is located far away from the art center.",
+        "ja": "アートセンターから遠く離れた場所にある。"
+      }
+    ],
+    "answer_index": 2,
+    "paraphrase": "looking for student photographers to show their nature photos ⇔ wants students to exhibit nature pictures"
+  },
+  {
+    "id": "set2-03",
+    "question": "What should Rachel do first if she wants to use the cafe gallery?",
+    "question_ja": "レイチェルがカフェギャラリーを使いたい場合、最初に何をすべきですか？",
+    "passage": "<mark>If you are interested in the cafe gallery, please let me know by Monday, and I will introduce you to the owner by email.</mark> After that, you can visit the cafe to check the wall size and decide how many frames you will need. I really hope many visitors will get a chance to see your wonderful photos.",
+    "passage_ja": "もしカフェギャラリーに興味があれば、月曜日までに私に知らせてください。そうすればメールでオーナーを紹介します。その後、カフェを訪れて壁のサイズを確認し、額縁がいくつ必要か決めることができます。たくさんの来場者にあなたの素晴らしい写真を見てもらえることを心から願っています。",
+    "choices": [
+      {
+        "en": "Tell Daniel by Monday so he can connect her with the owner.",
+        "ja": "オーナーにつないでもらえるよう、月曜日までにダニエルに伝える。"
+      },
+      {
+        "en": "Buy new photo frames before contacting anyone.",
+        "ja": "誰かに連絡する前に新しい写真立てを買う。"
+      },
+      {
+        "en": "Visit the cafe today and measure the walls herself.",
+        "ja": "今日カフェを訪れて自分で壁のサイズを測る。"
+      },
+      {
+        "en": "Send her printed photos directly to the cafe owner.",
+        "ja": "印刷した写真を直接カフェのオーナーに送る。"
+      }
+    ],
+    "answer_index": 0,
+    "paraphrase": "let me know by Monday, and I will introduce you to the owner ⇔ Tell Daniel by Monday so he can connect her with the owner"
+  },
+  {
+    "id": "set2-04",
+    "question": "What is true about a \"Library of Things\"?",
+    "question_ja": "「モノの図書館（Library of Things）」について正しいことはどれですか？",
+    "passage": "Most people think of libraries as quiet places to borrow books or magazines. However, a growing number of community libraries now offer a \"Library of Things.\" <mark>In addition to books, members can borrow useful everyday objects such as camping tents, sewing machines, and electric drills for a week or two.</mark> All they need is a regular library card.",
+    "passage_ja": "ほとんどの人は、図書館を本や雑誌を借りる静かな場所だと考えています。しかし、現在では「モノの図書館」を提供する地域の図書館が増えています。本に加えて、利用者はキャンプ用テントやミシン、電動ドリルといった便利な日用品を1〜2週間借りることができます。必要なのは通常の図書館カードだけです。",
+    "choices": [
+      {
+        "en": "It has replaced all of its books with tools and tents.",
+        "ja": "すべての本を道具やテントに置き換えてしまった。"
+      },
+      {
+        "en": "It allows members to borrow practical items besides books.",
+        "ja": "利用者は本以外にも実用的な品物を借りることができる。"
+      },
+      {
+        "en": "Members have to pay a high monthly fee to use the service.",
+        "ja": "利用者はサービスを使うために高額な月額料金を払う必要がある。"
+      },
+      {
+        "en": "Items borrowed from it can be kept for as long as a year.",
+        "ja": "そこから借りた品物は1年間もの間借りておくことができる。"
+      }
+    ],
+    "answer_index": 1,
+    "paraphrase": "In addition to books, members can borrow useful everyday objects ⇔ allows members to borrow practical items besides books"
+  },
+  {
+    "id": "set2-05",
+    "question": "What is one benefit of borrowing tools from these libraries?",
+    "question_ja": "こうした図書館から道具を借りる利点の一つは何ですか？",
+    "passage": "This service has become popular for several practical reasons. <mark>People do not have to buy expensive items that they might only use once or twice a year, and they also save storage space at home.</mark> It is also helpful for people who want to try a new hobby, like baking or photography, before deciding whether to buy their own equipment.",
+    "passage_ja": "このサービスはいくつかの実用的な理由で人気を集めています。人々は年に1、2回しか使わないかもしれない高価な品物を買わなくて済み、自宅の収納スペースも節約できます。また、お菓子作りや写真撮影など新しい趣味を始めたい人が、自分の道具を買うかどうか決める前に試してみるのにも役立ちます。",
+    "choices": [
+      {
+        "en": "Users can keep the borrowed equipment forever if they like it.",
+        "ja": "利用者は気に入れば借りた道具を永久にもらえる。"
+      },
+      {
+        "en": "Libraries offer free private lessons for every hobby.",
+        "ja": "図書館がすべての趣味に対して無料の個人レッスンを提供してくれる。"
       },
       {
         "en": "Users can avoid spending money on items they rarely need.",
         "ja": "利用者はめったに必要としない品物にお金を使うのを避けられる。"
       },
       {
-        "en": "People can learn how to repair broken camping tents for free.",
-        "ja": "人々は壊れたキャンプ用テントの修理方法を無料で学べる。"
+        "en": "People can sell their old tools directly at the library.",
+        "ja": "人々は古い道具を図書館で直接売ることができる。"
       }
     ],
     "answer_index": 2,
-    "paraphrase": "do not have to buy expensive items ⇔ avoid spending money on items / only use once or twice a year ⇔ rarely need"
+    "paraphrase": "do not have to buy expensive items ... only use once or twice a year ⇔ avoid spending money on items they rarely need"
+  },
+  {
+    "id": "set2-06",
+    "question": "How does a \"Library of Things\" help the environment?",
+    "question_ja": "「モノの図書館」は環境にどのように役立ちますか？",
+    "passage": "Sharing objects within a neighborhood is also good for the planet. <mark>When one drill or tent is shared by dozens of families instead of each household buying its own, fewer products need to be manufactured, which reduces waste.</mark> Some libraries even hold repair workshops where volunteers fix broken items so they can be used for many more years.",
+    "passage_ja": "地域内でモノを共有することは地球にとっても良いことです。各家庭がそれぞれ購入する代わりに、1台のドリルやテントを何十もの家族で共有すれば、製造する必要のある製品が減り、ゴミの削減につながります。一部の図書館では、ボランティアが壊れた品物を直してさらに何年も使えるようにする修理ワークショップさえ開催しています。",
+    "choices": [
+      {
+        "en": "It encourages factories to manufacture more plastic tools.",
+        "ja": "工場がより多くのプラスチック製道具を製造するのを促す。"
+      },
+      {
+        "en": "It cuts down on waste because fewer new items have to be made.",
+        "ja": "新しく作る品物が減るため、ゴミの削減につながる。"
+      },
+      {
+        "en": "It uses old books to make recycled camping equipment.",
+        "ja": "古い本を使ってリサイクルされたキャンプ用品を作る。"
+      },
+      {
+        "en": "It teaches residents how to grow vegetables at home.",
+        "ja": "住民に自宅で野菜を育てる方法を教える。"
+      }
+    ],
+    "answer_index": 1,
+    "paraphrase": "fewer products need to be manufactured, which reduces waste ⇔ cuts down on waste because fewer new items have to be made"
+  },
+  {
+    "id": "set2-07",
+    "question": "What challenge do some libraries face when running this service?",
+    "question_ja": "このサービスを運営する際、一部の図書館はどのような課題に直面していますか？",
+    "passage": "Running a Library of Things is not always simple for librarians. <mark>Unlike books, tools and kitchen machines need to be checked carefully for safety and cleaned every time they are returned.</mark> This takes extra staff time and storage room. However, many communities believe the benefits are worth the effort and continue to expand their collections.",
+    "passage_ja": "「モノの図書館」の運営は、司書にとって必ずしも簡単ではありません。本とは異なり、道具や調理家電は返却されるたびに安全性を慎重に確認し、清掃する必要があります。これにはスタッフの余分な時間と保管場所がかかります。しかし、多くの地域社会はその利点が労力に見合うと考えており、品揃えを拡大し続けています。",
+    "choices": [
+      {
+        "en": "Most residents are not interested in borrowing tools.",
+        "ja": "ほとんどの住民が道具を借りることに興味がない。"
+      },
+      {
+        "en": "Borrowers often forget how to read the instruction manuals.",
+        "ja": "借りた人が取扱説明書の読み方をよく忘れてしまう。"
+      },
+      {
+        "en": "Tools cannot be insured by local governments.",
+        "ja": "道具は地方自治体による保険をかけられない。"
+      },
+      {
+        "en": "Staff must spend extra time inspecting and cleaning returned items.",
+        "ja": "スタッフは返却された品物の点検や清掃に余分な時間をかけなければならない。"
+      }
+    ],
+    "answer_index": 3,
+    "paraphrase": "checked carefully for safety and cleaned ... takes extra staff time ⇔ spend extra time inspecting and cleaning returned items"
+  },
+  {
+    "id": "set3-01",
+    "question": "Why is Hannah writing to Leo?",
+    "question_ja": "ハンナはなぜレオにメールを書いていますか？",
+    "passage": "From: Hannah Clark / To: Leo Morales / Subject: International cooking workshop\n\nHi Leo,\n<mark>I am writing to invite you to an international cooking workshop that our college club is hosting next Friday.</mark> It will take place in the student lounge kitchen from 4:30 p.m. to 6:30 p.m. Last semester's event was a huge success, so we decided to hold another one before final exams begin.",
+    "passage_ja": "差出人：ハンナ・クラーク ／ 宛先：レオ・モラレス ／ 件名：国際料理ワークショップについて\n\nレオへ\n来週金曜日に私たちの大学サークルが主催する国際料理ワークショップに招待したくてメールしています。午後4時30分から6時30分まで学生ラウンジのキッチンで行われます。前学期のイベントが大成功だったので、期末試験が始まる前にもう一度開催することにしました。",
+    "choices": [
+      {
+        "en": "To ask him to help study for final exams.",
+        "ja": "期末試験の勉強を手伝ってほしいと頼むため。"
+      },
+      {
+        "en": "To invite him to a cooking event held by her club.",
+        "ja": "彼女のサークルが開く料理イベントに彼を招待するため。"
+      },
+      {
+        "en": "To tell him that last semester's workshop was canceled.",
+        "ja": "前学期のワークショップが中止になったと伝えるため。"
+      },
+      {
+        "en": "To ask how to reserve the student lounge kitchen.",
+        "ja": "学生ラウンジのキッチンの予約方法を尋ねるため。"
+      }
+    ],
+    "answer_index": 1,
+    "paraphrase": "invite you to an international cooking workshop that our college club is hosting ⇔ invite him to a cooking event held by her club"
+  },
+  {
+    "id": "set3-02",
+    "question": "What is true about this workshop?",
+    "question_ja": "このワークショップについて正しいことはどれですか？",
+    "passage": "This time, two exchange students from Thailand and Mexico will teach us how to make simple street foods from their home countries. <mark>You do not need any cooking experience because we will work in small teams and follow easy recipes step by step.</mark> All ingredients will be fresh and vegetarian-friendly, so everyone can enjoy tasting the dishes together.",
+    "passage_ja": "今回は、タイとメキシコからの留学生2人が、それぞれの母国の簡単な屋台料理の作り方を教えてくれます。少人数のチームで簡単なレシピを一つずつ進めていくので、料理の経験はまったく必要ありません。食材はすべて新鮮でベジタリアン対応なので、みんなで一緒に料理を味わうことができます。",
+    "choices": [
+      {
+        "en": "Beginners can join comfortably without prior cooking skills.",
+        "ja": "初心者でも料理の経験なしで安心して参加できる。"
+      },
+      {
+        "en": "Participants will cook complicated restaurant meals alone.",
+        "ja": "参加者は一人で複雑なレストラン料理を作る。"
+      },
+      {
+        "en": "A famous chef from Thailand will lead the whole event.",
+        "ja": "タイ出身の有名なシェフがイベント全体を指導する。"
+      },
+      {
+        "en": "Only students who eat meat can enjoy the dishes.",
+        "ja": "肉を食べる学生だけが料理を楽しめる。"
+      }
+    ],
+    "answer_index": 0,
+    "paraphrase": "do not need any cooking experience ⇔ Beginners can join comfortably without prior cooking skills"
+  },
+  {
+    "id": "set3-03",
+    "question": "What does Hannah tell Leo about joining the workshop?",
+    "question_ja": "ワークショップへの参加について、ハンナはレオに何を伝えていますか？",
+    "passage": "Club members can join for free, while non-members pay five dollars to cover the cost of ingredients. <mark>Since the kitchen can only hold twenty people, please sign up online by Wednesday if you want to save a spot.</mark> You can also bring a friend, as long as they register before the deadline too. I hope to see you there!",
+    "passage_ja": "サークルメンバーは無料で参加でき、非メンバーは食材費として5ドルを支払います。キッチンには20人しか入れないため、席を確保したい場合は水曜日までにオンラインで申し込んでください。締切前に登録すれば、友人を1人連れてくることもできます。当日会えるのを楽しみにしています！",
+    "choices": [
+      {
+        "en": "Everyone has to pay five dollars at the door.",
+        "ja": "全員が当日入口で5ドルを支払わなければならない。"
+      },
+      {
+        "en": "He cannot bring any friends to the student lounge.",
+        "ja": "学生ラウンジに友人を連れてくることはできない。"
+      },
+      {
+        "en": "He should register online by Wednesday because space is limited.",
+        "ja": "定員が限られているため、水曜日までにオンラインで登録すべきだ。"
+      },
+      {
+        "en": "Only club members are allowed to join the workshop.",
+        "ja": "サークルメンバーだけがワークショップへの参加を許されている。"
+      }
+    ],
+    "answer_index": 2,
+    "paraphrase": "can only hold twenty people, please sign up online by Wednesday ⇔ register online by Wednesday because space is limited"
+  },
+  {
+    "id": "set3-04",
+    "question": "What is true about artificial light at night?",
+    "question_ja": "夜間の人工光について正しいことはどれですか？",
+    "passage": "Bright streetlights, signs, and office windows make modern cities safer and easier to walk around after dark. However, scientists warn that too much artificial light at night—often called light pollution—has become a worldwide issue. <mark>In many urban areas today, the night sky is so bright that residents can hardly see the stars anymore.</mark>",
+    "passage_ja": "明るい街灯や看板、オフィスの窓は、暗くなった後の現代の都市をより安全で歩きやすくします。しかし科学者たちは、光害とも呼ばれる夜間の過剰な人工光が世界的な問題になっていると警告しています。今日、多くの都市部では夜空が明るすぎるため、住民はもはや星をほとんど見ることができません。",
+    "choices": [
+      {
+        "en": "It only affects small towns in the countryside.",
+        "ja": "田舎の小さな町にしか影響を与えない。"
+      },
+      {
+        "en": "It makes it difficult for city residents to view stars at night.",
+        "ja": "都市の住民が夜に星を見るのを難しくしている。"
+      },
+      {
+        "en": "It has completely disappeared in most modern cities.",
+        "ja": "ほとんどの現代都市では完全になくなった。"
+      },
+      {
+        "en": "It helps scientists observe planets more clearly from cities.",
+        "ja": "科学者が都市から惑星をよりはっきり観察するのに役立っている。"
+      }
+    ],
+    "answer_index": 1,
+    "paraphrase": "residents can hardly see the stars anymore ⇔ makes it difficult for city residents to view stars"
+  },
+  {
+    "id": "set3-05",
+    "question": "Why does bright city light cause problems for some wild animals?",
+    "question_ja": "明るい都市の光が一部の野生動物に問題を引き起こすのはなぜですか？",
+    "passage": "Light pollution does not just affect people who want to enjoy the night sky. It also confuses many wild animals that rely on natural darkness. <mark>For example, migrating birds that fly at night use moonlight and stars to find their way, so bright skyscrapers can cause them to lose their direction.</mark> Similarly, baby sea turtles sometimes crawl toward bright beach hotels instead of heading into the ocean.",
+    "passage_ja": "光害は夜空を楽しみたい人々だけに影響するわけではありません。自然な暗闇に頼って生きる多くの野生動物も混乱させます。例えば、夜間に飛ぶ渡り鳥は月明かりや星を使って進路を見つけるため、明るい高層ビルによって方向を見失ってしまうことがあります。同様に、ウミガメの赤ちゃんも海へ向かう代わりに、明るいビーチのホテルの方へ這っていってしまうことがあります。",
+    "choices": [
+      {
+        "en": "It prevents animals from finding warm places during winter.",
+        "ja": "冬に動物が暖かい場所を見つけるのを妨げるから。"
+      },
+      {
+        "en": "It makes ocean water too warm for baby sea turtles.",
+        "ja": "ウミガメの赤ちゃんにとって海水が暖かくなりすぎるから。"
+      },
+      {
+        "en": "It makes birds and sea turtles afraid to leave their nests.",
+        "ja": "鳥やウミガメが巣から出るのを怖がるようになるから。"
+      },
+      {
+        "en": "It interferes with how animals like birds and turtles find their way.",
+        "ja": "鳥やウミガメなどの動物が進路を見つけるのを妨げるから。"
+      }
+    ],
+    "answer_index": 3,
+    "paraphrase": "cause them to lose their direction / crawl toward bright beach hotels instead of heading into the ocean ⇔ interferes with how animals like birds and turtles find their way"
+  },
+  {
+    "id": "set3-06",
+    "question": "What are some cities doing to reduce light pollution?",
+    "question_ja": "一部の都市では光害を減らすためにどのような取り組みをしていますか？",
+    "passage": "To help protect wildlife, several cities are changing the way they light their streets. <mark>One effective step is adding covers to streetlights so that the light points downward onto the road instead of shining up into the sky.</mark> Some office buildings also turn off unnecessary lights during spring and autumn, when millions of birds migrate through urban areas.",
+    "passage_ja": "野生動物を守るため、いくつかの都市では通りの照明方法を変えています。効果的な対策の一つは、光が空に向かって上向きに照らされるのではなく、道路に向けて下向きに照らされるように街灯にカバーを付けることです。また、何百万羽もの鳥が都市部を通過して渡りをする春と秋には、不要な照明を消すオフィスビルもあります。",
+    "choices": [
+      {
+        "en": "They are putting covers on streetlights to direct light toward the ground.",
+        "ja": "光が地面に向かうように街灯にカバーを取り付けている。"
+      },
+      {
+        "en": "They are removing all streetlights from busy downtown roads.",
+        "ja": "混雑した繁華街の道路からすべての街灯を撤去している。"
+      },
+      {
+        "en": "They are banning office buildings from opening during spring and autumn.",
+        "ja": "春と秋にオフィスビルを開けることを禁止している。"
+      },
+      {
+        "en": "They are asking residents to keep their home lights on all night.",
+        "ja": "住民に一晩中家の明かりをつけておくよう求めている。"
+      }
+    ],
+    "answer_index": 0,
+    "paraphrase": "adding covers to streetlights so that the light points downward onto the road ⇔ putting covers on streetlights to direct light toward the ground"
+  },
+  {
+    "id": "set3-07",
+    "question": "Why are some residents concerned about dimming streetlights?",
+    "question_ja": "一部の住民が街灯を暗くすることを懸念しているのはなぜですか？",
+    "passage": "While environmental groups strongly support darker skies, not all residents agree right away. <mark>Some people worry that turning down streetlights could make sidewalks less safe for people walking home late at night.</mark> Experts point out, however, that well-designed downward lights and motion sensors can keep streets safe while still protecting wildlife and saving energy.",
+    "passage_ja": "環境保護団体はより暗い夜空を強く支持していますが、すべての住民がすぐに賛成するわけではありません。街灯を暗くすると、夜遅くに歩いて帰宅する人々にとって歩道の安全性が下がるのではないかと心配する人もいます。しかし専門家たちは、適切に設計された下向きの照明や人感センサーを使えば、野生動物を守り省エネを実現しながら通りの安全も保てると指摘しています。",
+    "choices": [
+      {
+        "en": "They believe motion sensors use too much electricity.",
+        "ja": "人感センサーは電力を消費しすぎると考えているから。"
+      },
+      {
+        "en": "They fear that darker streets might be less safe at night.",
+        "ja": "通りが暗くなると夜間の安全性が下がるかもしれないと心配しているから。"
+      },
+      {
+        "en": "They think wildlife will come into downtown areas if lights are dim.",
+        "ja": "照明が暗いと野生動物が繁華街に入ってくると思っているから。"
+      },
+      {
+        "en": "They prefer watching city lights rather than looking at stars.",
+        "ja": "星を見るより街の明かりを見る方が好きだから。"
+      }
+    ],
+    "answer_index": 1,
+    "paraphrase": "make sidewalks less safe for people walking home late at night ⇔ darker streets might be less safe at night"
   }
 ]
