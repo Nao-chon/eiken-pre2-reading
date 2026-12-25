@@ -5,23 +5,31 @@
 }
 
 :root {
-  --bg: #f5f7fa;
-  --surface: #ffffff;
-  --text: #1e293b;
-  --text-muted: #64748b;
-  --border: #e2e8f0;
-  --primary: #2563eb;
-  --primary-dark: #1d4ed8;
-  --correct-bg: #ecfdf5;
-  --correct-border: #10b981;
-  --correct-text: #065f46;
-  --wrong-bg: #fef2f2;
-  --wrong-border: #ef4444;
-  --wrong-text: #991b1b;
-  --highlight: #fef08a;
-  --warn-bg: #fef3c7;
-  --warn-text: #92400e;
-  --radius: 12px;
+  --bg: #f5efe6;
+  --surface: #fffdf9;
+  --surface-tint: #fbf5ec;
+  --text: #3b2a22;
+  --text-muted: #7a6356;
+  --border: #e5d9c8;
+  --pill-bg: #ebe1d3;
+
+  --orange: #d96833;
+  --orange-dark: #bf5624;
+  --orange-soft: #fdf0e8;
+
+  --green: #2f7d5b;
+  --green-bg: #eaf4ee;
+  --green-text: #1f5c41;
+
+  --red: #c94a4a;
+  --red-bg: #fbecec;
+  --red-text: #942f2f;
+
+  --highlight: #fce0b2;
+  --highlight-underline: #e5a55d;
+
+  --radius: 14px;
+  --shadow-soft: 0 2px 10px rgba(59, 42, 34, 0.05);
 }
 
 html,
@@ -49,86 +57,97 @@ body {
 
 /* 上部メニュー */
 .top-bar {
-  background: var(--surface);
-  border-bottom: 1px solid var(--border);
-  padding: 12px 14px 10px;
+  background: var(--bg);
+  padding: 16px 16px 10px;
 }
 
 .top-bar-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .app-title {
   margin: 0;
-  font-size: 1rem;
-  font-weight: 700;
+  font-size: 1.12rem;
+  font-weight: 800;
   letter-spacing: 0.02em;
+  color: var(--text);
 }
 
 .progress-badge {
-  font-size: 0.85rem;
-  font-weight: 600;
+  font-size: 0.82rem;
+  font-weight: 700;
   color: var(--text-muted);
-  background: var(--bg);
-  padding: 2px 10px;
+  background: var(--pill-bg);
+  padding: 3px 12px;
   border-radius: 999px;
 }
 
 .mode-tabs {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 8px;
+  gap: 10px;
 }
 
 .mode-tab {
   appearance: none;
-  border: 1.5px solid var(--border);
+  border: 1px solid var(--border);
   background: var(--surface);
   color: var(--text-muted);
-  font-size: 0.9rem;
-  font-weight: 600;
-  padding: 10px 8px;
-  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 9px 10px;
+  border-radius: 999px;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 7px;
+  box-shadow: var(--shadow-soft);
   transition: background-color 0.15s, border-color 0.15s, color 0.15s;
 }
 
 .mode-tab.active {
-  background: #eff6ff;
-  border-color: var(--primary);
-  color: var(--primary-dark);
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #fffdf9;
 }
 
 .count-pill {
-  font-size: 0.78rem;
-  font-weight: 700;
-  padding: 1px 7px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
   border-radius: 999px;
-  background: var(--border);
+  background: var(--pill-bg);
   color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .mode-tab.active .count-pill {
-  background: var(--primary);
-  color: #ffffff;
+  background: #fffdf9;
+  color: var(--orange);
 }
 
 .count-pill-warn {
-  background: var(--warn-bg);
-  color: var(--warn-text);
+  background: var(--red);
+  color: #fffdf9;
+}
+
+.mode-tab.active .count-pill-warn {
+  background: #fffdf9;
+  color: var(--red);
 }
 
 /* メイン */
 .main-content {
   flex: 1;
-  padding: 12px 14px 36px;
+  padding: 8px 16px 40px;
 }
 
 /* 状態カード（読み込み・完了・空） */
@@ -136,49 +155,54 @@ body {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 28px 20px;
+  padding: 32px 22px;
   text-align: center;
   margin-top: 16px;
+  box-shadow: var(--shadow-soft);
 }
 
 .status-title {
   margin: 0 0 8px;
   font-size: 1.1rem;
-  font-weight: 700;
+  font-weight: 800;
+  color: var(--text);
 }
 
 .status-message {
-  margin: 0 0 20px;
-  font-size: 0.95rem;
+  margin: 0 0 22px;
+  font-size: 0.94rem;
   color: var(--text-muted);
 }
 
 /* 設問（スクロール追従・コンパクト） */
 .question-sticky {
   position: sticky;
-  top: 0;
+  top: 8px;
   z-index: 10;
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  background: var(--surface-tint);
+  border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 10px 14px;
+  padding: 12px 15px;
   margin-bottom: 12px;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 4px 14px rgba(59, 42, 34, 0.08);
 }
 
 .question-label {
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--primary-dark);
-  margin-bottom: 2px;
+  flex-shrink: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--orange);
 }
 
 .question-en {
   margin: 0;
-  font-size: 0.98rem;
+  font-size: 0.96rem;
   font-weight: 700;
-  line-height: 1.45;
-  color: #0f172a;
+  line-height: 1.48;
+  color: var(--text);
 }
 
 /* 抜粋英文 */
@@ -186,14 +210,16 @@ body {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 16px;
+  padding: 18px 17px;
   margin-bottom: 14px;
+  box-shadow: var(--shadow-soft);
 }
 
 .passage-en p {
-  margin: 0 0 12px;
-  font-size: 1rem;
-  line-height: 1.75;
+  margin: 0 0 13px;
+  font-size: 0.99rem;
+  line-height: 1.78;
+  color: var(--text);
 }
 
 .passage-en p:last-child {
@@ -205,15 +231,15 @@ body {
   background: transparent;
   color: inherit;
   padding: 0;
-  border-radius: 3px;
+  border-radius: 4px;
   transition: background-color 0.25s ease;
 }
 
-/* 解答後に根拠箇所を黄色ハイライト */
+/* 解答後に根拠箇所を温かみのあるアンバーでハイライト */
 .quiz-view.answered .passage-en mark {
   background-color: var(--highlight);
-  padding: 1px 2px;
-  box-shadow: 0 1px 0 #eab308;
+  padding: 1px 3px;
+  box-shadow: inset 0 -2px 0 var(--highlight-underline);
 }
 
 /* 選択肢 */
@@ -230,19 +256,21 @@ body {
   background: var(--surface);
   border: 1.5px solid var(--border);
   border-radius: var(--radius);
-  padding: 13px 14px;
-  font-size: 0.96rem;
-  line-height: 1.45;
+  padding: 13px 15px;
+  font-size: 0.95rem;
+  line-height: 1.48;
   color: var(--text);
   cursor: pointer;
   display: flex;
   align-items: flex-start;
-  gap: 10px;
-  transition: border-color 0.15s, background-color 0.15s;
+  gap: 11px;
+  box-shadow: var(--shadow-soft);
+  transition: border-color 0.15s, background-color 0.15s, transform 0.1s;
 }
 
 .choice-btn:active:not(:disabled) {
-  background: #f1f5f9;
+  background: var(--surface-tint);
+  transform: scale(0.99);
 }
 
 .choice-btn:disabled {
@@ -251,14 +279,13 @@ body {
 
 .choice-num {
   flex-shrink: 0;
-  width: 24px;
-  height: 24px;
+  width: 25px;
+  height: 25px;
   border-radius: 50%;
-  background: var(--bg);
-  border: 1px solid var(--border);
+  background: var(--pill-bg);
   color: var(--text-muted);
-  font-size: 0.82rem;
-  font-weight: 700;
+  font-size: 0.8rem;
+  font-weight: 800;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -272,15 +299,15 @@ body {
 
 .choice-en {
   display: block;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .choice-ja {
   display: none;
-  margin-top: 4px;
-  font-size: 0.85rem;
+  margin-top: 5px;
+  font-size: 0.84rem;
   color: var(--text-muted);
-  line-height: 1.45;
+  line-height: 1.48;
 }
 
 .quiz-view.answered .choice-ja {
@@ -289,31 +316,40 @@ body {
 
 /* 正解・不正解のスタイル */
 .choice-btn.is-correct {
-  background: var(--correct-bg);
-  border-color: var(--correct-border);
-  color: var(--correct-text);
+  background: var(--green-bg);
+  border-color: var(--green);
+  color: var(--green-text);
 }
 
 .choice-btn.is-correct .choice-num {
-  background: var(--correct-border);
-  border-color: var(--correct-border);
-  color: #ffffff;
+  background: var(--green);
+  color: #fffdf9;
+}
+
+.choice-btn.is-correct .choice-ja {
+  color: var(--green-text);
+  opacity: 0.88;
 }
 
 .choice-btn.is-wrong {
-  background: var(--wrong-bg);
-  border-color: var(--wrong-border);
-  color: var(--wrong-text);
+  background: var(--red-bg);
+  border-color: var(--red);
+  color: var(--red-text);
 }
 
 .choice-btn.is-wrong .choice-num {
-  background: var(--wrong-border);
-  border-color: var(--wrong-border);
-  color: #ffffff;
+  background: var(--red);
+  color: #fffdf9;
+}
+
+.choice-btn.is-wrong .choice-ja {
+  color: var(--red-text);
+  opacity: 0.88;
 }
 
 .choice-btn.is-dimmed {
-  opacity: 0.65;
+  opacity: 0.62;
+  box-shadow: none;
 }
 
 /* 解答後フィードバック */
@@ -326,57 +362,56 @@ body {
 
 .result-banner {
   border-radius: var(--radius);
-  padding: 14px 16px;
-  border: 1.5px solid transparent;
+  padding: 13px 16px;
+  color: #fffdf9;
+  box-shadow: var(--shadow-soft);
 }
 
 .result-banner.correct {
-  background: var(--correct-bg);
-  border-color: var(--correct-border);
-  color: var(--correct-text);
+  background: var(--green);
 }
 
 .result-banner.wrong {
-  background: var(--wrong-bg);
-  border-color: var(--wrong-border);
-  color: var(--wrong-text);
+  background: var(--red);
 }
 
 .result-banner-main {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 1.08rem;
-  font-weight: 700;
+  font-size: 1.05rem;
+  font-weight: 800;
 }
 
 .review-notice {
   margin: 4px 0 0;
-  font-size: 0.85rem;
-  opacity: 0.9;
+  font-size: 0.83rem;
+  color: rgba(255, 253, 249, 0.92);
 }
 
 .explanation-card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 14px 16px;
+  padding: 15px 17px;
+  box-shadow: var(--shadow-soft);
 }
 
 .paraphrase-card {
-  background: #fffbeb;
-  border-color: #fde68a;
+  border-left: 4px solid var(--orange);
+  background: var(--surface);
 }
 
 .explanation-heading {
   margin: 0 0 6px;
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--text-muted);
+  font-size: 0.84rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--text);
 }
 
 .paraphrase-card .explanation-heading {
-  color: var(--warn-text);
+  color: var(--orange-dark);
 }
 
 .sub-heading {
@@ -387,17 +422,17 @@ body {
 
 .paraphrase-text {
   margin: 0;
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   font-weight: 600;
-  color: #78350f;
-  line-height: 1.6;
+  color: var(--text);
+  line-height: 1.65;
 }
 
 .ja-text {
   margin: 0;
-  font-size: 0.93rem;
-  line-height: 1.7;
-  color: var(--text);
+  font-size: 0.92rem;
+  line-height: 1.72;
+  color: var(--text-muted);
 }
 
 .passage-ja p {
@@ -419,32 +454,36 @@ body {
   width: 100%;
   border: none;
   border-radius: var(--radius);
-  background: var(--primary);
-  color: #ffffff;
+  background: var(--orange);
+  color: #fffdf9;
   font-size: 1rem;
-  font-weight: 700;
+  font-weight: 800;
+  letter-spacing: 0.03em;
   padding: 14px 16px;
   cursor: pointer;
+  box-shadow: 0 4px 12px rgba(217, 104, 51, 0.28);
+  transition: background-color 0.15s, transform 0.1s;
 }
 
 .primary-btn:active {
-  background: var(--primary-dark);
+  background: var(--orange-dark);
+  transform: scale(0.99);
 }
 
 .secondary-btn {
   appearance: none;
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 999px;
   background: var(--surface);
   color: var(--text-muted);
-  font-size: 0.85rem;
-  font-weight: 600;
-  padding: 8px 14px;
+  font-size: 0.83rem;
+  font-weight: 700;
+  padding: 7px 14px;
   cursor: pointer;
 }
 
 .secondary-btn:active {
-  background: #f1f5f9;
+  background: var(--surface-tint);
 }
 
 .next-action-bar {
